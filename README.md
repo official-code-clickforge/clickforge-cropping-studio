@@ -1,0 +1,1 @@
+# clickforge-cropping-studio
